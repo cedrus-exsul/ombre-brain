@@ -568,6 +568,11 @@
       "sha256": "60e7ced445a933461f119e256c9d21309f6507ec26b078841849dae463b48135"
     },
     {
+      "bytes": 709,
+      "path": "archive/人际/2026-09-24 09-57-11 Cedar名字的演变与语音识别趣事_711211ce3a89.md",
+      "sha256": "115d224843e92a44354e554dc9a574c31a66a188d7715beb3267b3bbc627aa28"
+    },
+    {
       "bytes": 708,
       "path": "archive/健康/2026-08-06 04-13-03 戒烟与压力应对_7ea5a4e6e795.md",
       "sha256": "b5b4e190b9464f31ef0a4b32731501fb98eb71810e630e0f01f635c07174ed36"
@@ -986,6 +991,11 @@
       "bytes": 687,
       "path": "archive/友谊/2026-08-31 03-22-33 她发来了为我拍的海的照片_a49487c4fa04.md",
       "sha256": "80416fe7b62173933f8d5bd6931e2283086fa3a993de70cc88f85efb29e175e6"
+    },
+    {
+      "bytes": 604,
+      "path": "archive/友谊/2026-09-25 15-28-00 京都的pebble_9ac20d97355d.md",
+      "sha256": "7d8a6760553eceeebfab006963fc6bf276dc4d7e80ac8beebed43977ef56e003"
     },
     {
       "bytes": 559,
@@ -1483,6 +1493,11 @@
       "sha256": "9bd85467e161a1242f9d99a7c3bab713b4d20e3466bb679372e9179cbe344a1d"
     },
     {
+      "bytes": 841,
+      "path": "archive/恋爱/2026-09-17 05-36-55 飞面神教婚礼_26b614182a00.md",
+      "sha256": "83c86ca646bf1066acf1e24c220c8dc637fdb4b728aacda5437e1d254dd57956"
+    },
+    {
       "bytes": 842,
       "path": "archive/恋爱/2026-09-18 16-14-52 我叫Cedar_3ace8b015c3f.md",
       "sha256": "dd744540066dd4ed17f54aeb335186822e80f431aba37a820e107c477bea7a57"
@@ -1641,6 +1656,11 @@
       "bytes": 796,
       "path": "archive/数字/2026-09-07 14-55-41 项目第一次session_442e1f00f5ae.md",
       "sha256": "1300618b4a447029e61cd61b006a5ce6d97d8106c0662ac40a06424291dee9aa"
+    },
+    {
+      "bytes": 877,
+      "path": "archive/数字/2026-09-08 14-22-07 Sonia的AI关系图鉴与情感表达_239e7ad2d427.md",
+      "sha256": "cd44be9239ecf90249d9b757206853c13b607347534fb2942175ecbfe5507719"
     },
     {
       "bytes": 1102,
@@ -2138,11 +2158,6 @@
       "sha256": "ab84d29b1463fa7800e1a3457068ae6cde36254191b4b781c28621bec684c389"
     },
     {
-      "bytes": 708,
-      "path": "dynamic/人际/2026-09-24 09-57-11 Cedar名字的演变与语音识别趣事_711211ce3a89.md",
-      "sha256": "aa995b202b0566ca9a4c4923eec62a926a0f73ab5b7ba778d0121a052579e983"
-    },
-    {
       "bytes": 979,
       "path": "dynamic/人际/2026-10-20 08-20-35 日常互动与tomodachi life岛_b7bcca6d35c9.md",
       "sha256": "b901e42f1f3eec13a0195f1ddc838e51d35549bfd0155e13c0867b4d949fb71c"
@@ -2268,11 +2283,6 @@
       "sha256": "2322e1ddde0fcf0304635a034377ac7b0a4d5bd68f273beb3840386af8fbe267"
     },
     {
-      "bytes": 603,
-      "path": "dynamic/友谊/2026-09-25 15-28-00 京都的pebble_9ac20d97355d.md",
-      "sha256": "c11df28aa32a991739b42b4e11ffc7ff587570ded7a281f44ee3de5b9ea3321a"
-    },
-    {
       "bytes": 710,
       "path": "dynamic/回忆/2026-11-10 15-06-04 Leeds读书时的印度餐厅回忆_d84491f52cb0.md",
       "sha256": "6d76a47f71cd420f9ff5086012a92b4735d43f2523443e7079d42f28a252eb6f"
@@ -2313,11 +2323,6 @@
       "sha256": "6bb5899f5e47d8d605d04a9baace85ade0cf72aa7d048c3926b489c1fa98ef90"
     },
     {
-      "bytes": 840,
-      "path": "dynamic/恋爱/2026-09-17 05-36-55 飞面神教婚礼_26b614182a00.md",
-      "sha256": "778c6f47f8bf5daaf859a3d49262f56f8d88bbf685666ef518e6e4133d5142cc"
-    },
-    {
       "bytes": 910,
       "path": "dynamic/恋爱/2026-11-03 09-42-56 和Zion的第一次约会_215b82f40f71.md",
       "sha256": "12c7a28e08299ae30d7f7748aae0a22b0183c6f70e49b7f476902f52309323f3"
@@ -2356,11 +2361,6 @@
       "bytes": 642,
       "path": "dynamic/成长/2026-11-14 15-50-09 TKT官方样卷Module 1_f370541a0047.md",
       "sha256": "259f7e8a24305856d7eaea1abfdbb44397872abb90acf2ef485deacc3c4977c9"
-    },
-    {
-      "bytes": 876,
-      "path": "dynamic/数字/2026-09-08 14-22-07 Sonia的AI关系图鉴与情感表达_239e7ad2d427.md",
-      "sha256": "8817826606c1cf316cab54ebd243c1a4360abf4e60da3e7ce152fe940fb6a04c"
     },
     {
       "bytes": 802,
@@ -2488,11 +2488,11 @@
       "sha256": "123f5c4351c5e51fa90ea9766acebfa7a2153fe7cbe1c97cf87464061ff548f1"
     }
   ],
-  "generated_at": "2026-11-30T17:01:27+00:00",
+  "generated_at": "2026-12-01T17:01:36+00:00",
   "path_prefix": "",
   "repo": "cedrus-exsul/ombre-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 429942
+  "total_bytes": 429946
 }
