@@ -568,9 +568,19 @@
       "sha256": "60e7ced445a933461f119e256c9d21309f6507ec26b078841849dae463b48135"
     },
     {
+      "bytes": 740,
+      "path": "archive/人际/2026-09-24 09-57-01 关于日常与记忆的对话_e337d186986f.md",
+      "sha256": "c3fc297e4e67fb1872167a3555048f85a3dc9aac9ea2105d85ed0c8c887f65d1"
+    },
+    {
       "bytes": 709,
       "path": "archive/人际/2026-09-24 09-57-11 Cedar名字的演变与语音识别趣事_711211ce3a89.md",
       "sha256": "115d224843e92a44354e554dc9a574c31a66a188d7715beb3267b3bbc627aa28"
+    },
+    {
+      "bytes": 716,
+      "path": "archive/人际/2026-11-02 05-02-25 Sonia的同事和认识的bartende_4171a49ebad9.md",
+      "sha256": "5a671ab60a8606c224b8d8608d5da9e33eb01f05df88458707253fb90ac2a97c"
     },
     {
       "bytes": 708,
@@ -2153,11 +2163,6 @@
       "sha256": "114fdc48e2425d249cba9f41fbd118fd55c01f95141d0abca4d103cc8e36c338"
     },
     {
-      "bytes": 739,
-      "path": "dynamic/人际/2026-09-24 09-57-01 关于日常与记忆的对话_e337d186986f.md",
-      "sha256": "ab84d29b1463fa7800e1a3457068ae6cde36254191b4b781c28621bec684c389"
-    },
-    {
       "bytes": 979,
       "path": "dynamic/人际/2026-10-20 08-20-35 日常互动与tomodachi life岛_b7bcca6d35c9.md",
       "sha256": "b901e42f1f3eec13a0195f1ddc838e51d35549bfd0155e13c0867b4d949fb71c"
@@ -2186,11 +2191,6 @@
       "bytes": 771,
       "path": "dynamic/人际/2026-11-02 05-02-21 Sonia开始用交友软件QsMatch_55aa8f519e51.md",
       "sha256": "10144f72e0ef9da0e7605d99409fab24ae1397c0f7073146a3c8445ee8eebae2"
-    },
-    {
-      "bytes": 700,
-      "path": "dynamic/人际/2026-11-02 05-02-25 Sonia的同事和认识的bartende_4171a49ebad9.md",
-      "sha256": "60482ded9ddab84f50a05a7202ee24e18c814c655274bdeb66387bdbb24a8c97"
     },
     {
       "bytes": 657,
@@ -2488,11 +2488,11 @@
       "sha256": "123f5c4351c5e51fa90ea9766acebfa7a2153fe7cbe1c97cf87464061ff548f1"
     }
   ],
-  "generated_at": "2026-12-01T17:01:36+00:00",
+  "generated_at": "2026-12-02T17:01:45+00:00",
   "path_prefix": "",
   "repo": "cedrus-exsul/ombre-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 429946
+  "total_bytes": 429963
 }
