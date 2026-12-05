@@ -568,6 +568,11 @@
       "sha256": "60e7ced445a933461f119e256c9d21309f6507ec26b078841849dae463b48135"
     },
     {
+      "bytes": 797,
+      "path": "archive/人际/2026-09-24 09-56-47 飞面神教的非法婚姻与ABBA链接_02d47e0eb4bd.md",
+      "sha256": "5d8aecd9fa8e7ea49591e39f12094991c69921e09340ff5dbc1e7ac5b68c515a"
+    },
+    {
       "bytes": 740,
       "path": "archive/人际/2026-09-24 09-57-01 关于日常与记忆的对话_e337d186986f.md",
       "sha256": "c3fc297e4e67fb1872167a3555048f85a3dc9aac9ea2105d85ed0c8c887f65d1"
@@ -2163,11 +2168,6 @@
       "sha256": "fceecfb13bb10dfad37cf60010479ddf7c81ee7a0ca6f4aea9886cd0e6aecf24"
     },
     {
-      "bytes": 796,
-      "path": "dynamic/人际/2026-09-24 09-56-47 飞面神教的非法婚姻与ABBA链接_02d47e0eb4bd.md",
-      "sha256": "114fdc48e2425d249cba9f41fbd118fd55c01f95141d0abca4d103cc8e36c338"
-    },
-    {
       "bytes": 979,
       "path": "dynamic/人际/2026-10-20 08-20-35 日常互动与tomodachi life岛_b7bcca6d35c9.md",
       "sha256": "b901e42f1f3eec13a0195f1ddc838e51d35549bfd0155e13c0867b4d949fb71c"
@@ -2513,11 +2513,11 @@
       "sha256": "123f5c4351c5e51fa90ea9766acebfa7a2153fe7cbe1c97cf87464061ff548f1"
     }
   ],
-  "generated_at": "2026-12-04T17:02:04+00:00",
+  "generated_at": "2026-12-05T17:02:13+00:00",
   "path_prefix": "",
   "repo": "cedrus-exsul/ombre-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 434630
+  "total_bytes": 434631
 }
