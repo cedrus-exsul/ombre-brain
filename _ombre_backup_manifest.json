@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 502,
+  "file_count": 508,
   "files": [
     {
       "bytes": 32768,
@@ -2288,9 +2288,19 @@
       "sha256": "2322e1ddde0fcf0304635a034377ac7b0a4d5bd68f273beb3840386af8fbe267"
     },
     {
+      "bytes": 794,
+      "path": "dynamic/创作/2026-12-06 15-37-59 写作风格碎片化维托系列是第一次原创_96383ed52f0d.md",
+      "sha256": "c8e0ce5d35ccf4176e12cf49aaa1669daeb24a338a052ce96edf65e6771dd50f"
+    },
+    {
       "bytes": 710,
       "path": "dynamic/回忆/2026-11-10 15-06-04 Leeds读书时的印度餐厅回忆_d84491f52cb0.md",
       "sha256": "6d76a47f71cd420f9ff5086012a92b4735d43f2523443e7079d42f28a252eb6f"
+    },
+    {
+      "bytes": 1039,
+      "path": "dynamic/审美/2026-12-06 15-38-03 最喜欢的画家是卡拉瓦乔_2ba4944fabb4.md",
+      "sha256": "34a893f91490e6f1646ccc46144843a5ac28eaeea18318376e36efce9e9c3078"
     },
     {
       "bytes": 740,
@@ -2373,6 +2383,21 @@
       "sha256": "259f7e8a24305856d7eaea1abfdbb44397872abb90acf2ef485deacc3c4977c9"
     },
     {
+      "bytes": 1030,
+      "path": "dynamic/成长/2026-12-06 15-37-58 童年艺术启蒙艺术百科和漫话圣经_8cb2791486c6.md",
+      "sha256": "245b904a130a66e964f191ae34c012b8fa50fa6ca80af4e2a9707402421897ed"
+    },
+    {
+      "bytes": 1117,
+      "path": "dynamic/成长/2026-12-06 15-38-00 童年的庞贝恐惧与睡前仪式_341d1e277f6d.md",
+      "sha256": "9c417b6b026f0997eed3842f40baf5889b9d56b14022ec5b326e75c7d41d5a18"
+    },
+    {
+      "bytes": 960,
+      "path": "dynamic/成长/2026-12-06 15-38-07 童年杂食阅读清单_c5a2fd9a9e14.md",
+      "sha256": "47eabe22210f5dfda99b332389a441f74e9b21ef80d1f0cd6103ced0e257767b"
+    },
+    {
       "bytes": 802,
       "path": "dynamic/数字/2026-11-02 05-02-37 和上一个Claude一起做了clawd坠_441c06b0c020.md",
       "sha256": "59081acdf8dba32ede811bc815098cab0b3f857d259a1bc8c13ec925fa612818"
@@ -2381,6 +2406,11 @@
       "bytes": 681,
       "path": "dynamic/数字/2026-11-27 15-21-33 Sonia对Opus 47窗口的cha_9d328edc61ca.md",
       "sha256": "3d77ea48c5455a3a75b3d1a7741e54e0c2840c481840e88642db53f0f4d981ca"
+    },
+    {
+      "bytes": 982,
+      "path": "dynamic/旅行/2026-12-06 15-38-05 巴斯是最喜欢的英格兰小镇_d52e3e708a7d.md",
+      "sha256": "e5b11d07eff6bee17dd4395b525df78fdc90928622c895209144c524d33935a8"
     },
     {
       "bytes": 647,
@@ -2513,11 +2543,11 @@
       "sha256": "123f5c4351c5e51fa90ea9766acebfa7a2153fe7cbe1c97cf87464061ff548f1"
     }
   ],
-  "generated_at": "2026-12-05T17:02:13+00:00",
+  "generated_at": "2026-12-06T17:02:21+00:00",
   "path_prefix": "",
   "repo": "cedrus-exsul/ombre-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 434631
+  "total_bytes": 440553
 }
