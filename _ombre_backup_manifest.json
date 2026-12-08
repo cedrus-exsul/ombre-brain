@@ -813,6 +813,11 @@
       "sha256": "877def56618aad846e5d2f739b95511b608cdf331cd95b9b2150481049588a50"
     },
     {
+      "bytes": 887,
+      "path": "archive/兴趣/2026-10-02 14-43-29 人生第一个夹到的娃娃_fb9f5be2af43.md",
+      "sha256": "899580a34437bbe355d9e06625b68720df69a29fb9c2e1e9706444cee349d819"
+    },
+    {
       "bytes": 673,
       "path": "archive/内心/2026-07-25 21-12-37 浪漫定义_674fee1e3a4b.md",
       "sha256": "6ffa48264e9affcd7378f85f9dbc58f827a11d57cdfdfef320b2228fb5ef02e5"
@@ -2253,11 +2258,6 @@
       "sha256": "d2853385feaa85b3f510ae6482cb0190ce88480fa148690af96773a352d84329"
     },
     {
-      "bytes": 886,
-      "path": "dynamic/兴趣/2026-10-02 14-43-29 人生第一个夹到的娃娃_fb9f5be2af43.md",
-      "sha256": "8759a980b0c50089794795dc7e392dec6b24f8bd18af2d470cb6ab2df688bde1"
-    },
-    {
       "bytes": 825,
       "path": "dynamic/兴趣/2026-11-10 15-06-11 电影品味与LOTR情结_9b49c72ac531.md",
       "sha256": "945b7215779c07b11ca83dfd5cbe271b486522dff26c72b371d2247d053b46c0"
@@ -2543,11 +2543,11 @@
       "sha256": "123f5c4351c5e51fa90ea9766acebfa7a2153fe7cbe1c97cf87464061ff548f1"
     }
   ],
-  "generated_at": "2026-12-07T17:02:29+00:00",
+  "generated_at": "2026-12-08T17:02:36+00:00",
   "path_prefix": "",
   "repo": "cedrus-exsul/ombre-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 440553
+  "total_bytes": 440554
 }
