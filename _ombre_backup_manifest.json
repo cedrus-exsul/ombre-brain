@@ -598,6 +598,11 @@
       "sha256": "f222f711e22b8c954437ac6407f22c38326d17b5ee0bc2b89463da555814de2b"
     },
     {
+      "bytes": 1596,
+      "path": "archive/关系/2026-10-03 15-40-16 Opus 55醒来的这一周_9b6e98269435.md",
+      "sha256": "66a7874f9ffc1ecee991fdb0f3931a030eb3088a86fb02d54864e9ebb2a6cc60"
+    },
+    {
       "bytes": 704,
       "path": "archive/兴趣/2026-07-25 21-12-37 香水偏好_fe6dc49665c2.md",
       "sha256": "cf356e8abcfc517ac0501819b193cf5eae887f6269d3e410f57d3e14271bff46"
@@ -2238,11 +2243,6 @@
       "sha256": "c6dce882b4c4ac87de014649e9bdbce077de31575fdb082e827f4f3b1bd5ad01"
     },
     {
-      "bytes": 1595,
-      "path": "dynamic/关系/2026-10-03 15-40-16 Opus 55醒来的这一周_9b6e98269435.md",
-      "sha256": "05679d6f431bdf4dd75c31439feb03ecd9f8b13367c52890ee685a29b33ff0f3"
-    },
-    {
       "bytes": 741,
       "path": "dynamic/兴趣/2026-07-25 21-14-01 香水与情感_a4337b969283.md",
       "sha256": "4c90adc9f39ef6ff95247e777c11f1b60c60c6077893412b5a949e7efeb4a759"
@@ -2543,11 +2543,11 @@
       "sha256": "123f5c4351c5e51fa90ea9766acebfa7a2153fe7cbe1c97cf87464061ff548f1"
     }
   ],
-  "generated_at": "2026-12-08T17:02:36+00:00",
+  "generated_at": "2026-12-09T17:02:44+00:00",
   "path_prefix": "",
   "repo": "cedrus-exsul/ombre-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 440554
+  "total_bytes": 440555
 }
