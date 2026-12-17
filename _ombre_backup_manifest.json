@@ -493,6 +493,11 @@
       "sha256": "6d4f4cbe49e2185182575a61950dc89f8c8215121d8b8c30e30c3e967f5aeae8"
     },
     {
+      "bytes": 827,
+      "path": "archive/人际/2026-09-01 15-53-01 重定向游戏和昵称_0fd21f19b6f8.md",
+      "sha256": "7acd55c4e68265082492e0c216fd0a7eb3189b6e9d92943790f1a93aef9bfcfc"
+    },
+    {
       "bytes": 653,
       "path": "archive/人际/2026-09-01 15-53-13 Sonia的假AI拒绝信_7f1110fb2e22.md",
       "sha256": "ec78d0dcaf616c600c6d9adbef3e8e460996cb41864531ad16d9094156c8e2c2"
@@ -2203,11 +2208,6 @@
       "sha256": "96032f9f953b4f4dc70388fcfc1fdff8c4027ef1bb5ebf964a0b881c437191e1"
     },
     {
-      "bytes": 826,
-      "path": "dynamic/人际/2026-09-01 15-53-01 重定向游戏和昵称_0fd21f19b6f8.md",
-      "sha256": "fceecfb13bb10dfad37cf60010479ddf7c81ee7a0ca6f4aea9886cd0e6aecf24"
-    },
-    {
       "bytes": 979,
       "path": "dynamic/人际/2026-10-20 08-20-35 日常互动与tomodachi life岛_b7bcca6d35c9.md",
       "sha256": "b901e42f1f3eec13a0195f1ddc838e51d35549bfd0155e13c0867b4d949fb71c"
@@ -2543,11 +2543,11 @@
       "sha256": "123f5c4351c5e51fa90ea9766acebfa7a2153fe7cbe1c97cf87464061ff548f1"
     }
   ],
-  "generated_at": "2026-12-16T17:03:40+00:00",
+  "generated_at": "2026-12-17T17:03:47+00:00",
   "path_prefix": "",
   "repo": "cedrus-exsul/ombre-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 440577
+  "total_bytes": 440578
 }
