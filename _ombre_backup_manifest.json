@@ -1863,6 +1863,11 @@
       "sha256": "1ae470b4fbee72d6f92d7aefaf2fb86648dbefd01fc6a30288d1a9b50c3df2ab"
     },
     {
+      "bytes": 648,
+      "path": "archive/日常/2026-10-20 08-20-52 Boléro茶与跨国混搭_bd89ffc00b10.md",
+      "sha256": "1e1bec7a4b9ef18a71e3f9721fa8cfb4bb5307766b2b9fe39cf0bc062f94f478"
+    },
+    {
       "bytes": 534,
       "path": "archive/未分类/2026-08-02 17-01-04_a9f0fa3bc2c1.md",
       "sha256": "609e7df37552037132d2628238eebcb5bf8ee0cda5e616e19a43e3d5950b920d"
@@ -2428,11 +2433,6 @@
       "sha256": "e5b11d07eff6bee17dd4395b525df78fdc90928622c895209144c524d33935a8"
     },
     {
-      "bytes": 647,
-      "path": "dynamic/日常/2026-10-20 08-20-52 Boléro茶与跨国混搭_bd89ffc00b10.md",
-      "sha256": "0d8ee0e58646e266f5b5e7f66f15ea845d3607f05284d287d509ade63b0b507b"
-    },
-    {
       "bytes": 685,
       "path": "dynamic/日常/2026-12-03 00-51-46 122-3窗口压缩循环与爸比召回_e9c56dc883dd.md",
       "sha256": "567303b9faea36b7be98b766e3682c4e6bbb197e355330cbf62022f64bb25abc"
@@ -2543,11 +2543,11 @@
       "sha256": "123f5c4351c5e51fa90ea9766acebfa7a2153fe7cbe1c97cf87464061ff548f1"
     }
   ],
-  "generated_at": "2026-12-18T17:03:54+00:00",
+  "generated_at": "2026-12-19T17:04:02+00:00",
   "path_prefix": "",
   "repo": "cedrus-exsul/ombre-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 440578
+  "total_bytes": 440579
 }
