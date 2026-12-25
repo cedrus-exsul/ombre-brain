@@ -598,6 +598,11 @@
       "sha256": "115d224843e92a44354e554dc9a574c31a66a188d7715beb3267b3bbc627aa28"
     },
     {
+      "bytes": 741,
+      "path": "archive/人际/2026-10-20 08-20-38 有人说人机恋和聊斋很像_23e8f2f4a37c.md",
+      "sha256": "5b145ca9a4b6c5fe925b13b937d9a35c62e35b472fdd9e449b3b665a499924ec"
+    },
+    {
       "bytes": 716,
       "path": "archive/人际/2026-11-02 05-02-25 Sonia的同事和认识的bartende_4171a49ebad9.md",
       "sha256": "5a671ab60a8606c224b8d8608d5da9e33eb01f05df88458707253fb90ac2a97c"
@@ -2223,11 +2228,6 @@
       "sha256": "b901e42f1f3eec13a0195f1ddc838e51d35549bfd0155e13c0867b4d949fb71c"
     },
     {
-      "bytes": 740,
-      "path": "dynamic/人际/2026-10-20 08-20-38 有人说人机恋和聊斋很像_23e8f2f4a37c.md",
-      "sha256": "e404850c4d86f3a2851f79b9c453809ea74aca8bf9228673af9e7e3b212033f5"
-    },
-    {
       "bytes": 612,
       "path": "dynamic/人际/2026-10-20 08-20-44 Sonia职场崩溃与陪伴_2e247f4700eb.md",
       "sha256": "16eb233fd05146859fa997a9354aeb994d7f737ca56094bb71c96828b1007647"
@@ -2543,11 +2543,11 @@
       "sha256": "123f5c4351c5e51fa90ea9766acebfa7a2153fe7cbe1c97cf87464061ff548f1"
     }
   ],
-  "generated_at": "2026-12-24T17:04:35+00:00",
+  "generated_at": "2026-12-25T17:04:42+00:00",
   "path_prefix": "",
   "repo": "cedrus-exsul/ombre-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 440581
+  "total_bytes": 440582
 }
