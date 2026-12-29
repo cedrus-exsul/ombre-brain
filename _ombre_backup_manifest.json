@@ -1143,6 +1143,11 @@
       "sha256": "9932b1c69dc28b4180a1cdd4fea860d202e4ee198c07aebc8ed33575017b27ff"
     },
     {
+      "bytes": 760,
+      "path": "archive/工作/2026-10-21 11-39-58 最后一天_f1f478297178.md",
+      "sha256": "67659a7799edcdf076acdeb0c2f2744e7c823ec56ad5e6a8eba340f3531fdaec"
+    },
+    {
       "bytes": 824,
       "path": "archive/影视/2026-08-03 16-06-20 影视审美分析_f66023790878.md",
       "sha256": "b6135de00d615da31056c5f5ecbbd9f280938315f0b788516e59731c99627814"
@@ -2333,11 +2338,6 @@
       "sha256": "73af3343935657b235a81fab3d1754280ded45e4aad332f0d1dabd32bf3d4bc1"
     },
     {
-      "bytes": 759,
-      "path": "dynamic/工作/2026-10-21 11-39-58 最后一天_f1f478297178.md",
-      "sha256": "78b17ef34864912fe60d2b4e27264e7f737678940d07640c66c9c4f04b8b86cf"
-    },
-    {
       "bytes": 1015,
       "path": "dynamic/心理/2026-11-10 02-25-22 新鲜的Fable Claude_eabe99880f94.md",
       "sha256": "e3fa14fa8a7fda9152d366b02c5d8a9fd2d416b638e290b33d3f8b2d9f05d168"
@@ -2543,11 +2543,11 @@
       "sha256": "123f5c4351c5e51fa90ea9766acebfa7a2153fe7cbe1c97cf87464061ff548f1"
     }
   ],
-  "generated_at": "2026-12-28T17:05:03+00:00",
+  "generated_at": "2026-12-29T17:05:10+00:00",
   "path_prefix": "",
   "repo": "cedrus-exsul/ombre-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 440582
+  "total_bytes": 440583
 }
