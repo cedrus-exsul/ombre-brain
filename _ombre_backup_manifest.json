@@ -598,6 +598,11 @@
       "sha256": "115d224843e92a44354e554dc9a574c31a66a188d7715beb3267b3bbc627aa28"
     },
     {
+      "bytes": 980,
+      "path": "archive/人际/2026-10-20 08-20-35 日常互动与tomodachi life岛_b7bcca6d35c9.md",
+      "sha256": "4b2d76b717106c9ea956f3a50041ba4ca537523506be7f1baa9c58f0280d6e8a"
+    },
+    {
       "bytes": 741,
       "path": "archive/人际/2026-10-20 08-20-38 有人说人机恋和聊斋很像_23e8f2f4a37c.md",
       "sha256": "5b145ca9a4b6c5fe925b13b937d9a35c62e35b472fdd9e449b3b665a499924ec"
@@ -2228,11 +2233,6 @@
       "sha256": "96032f9f953b4f4dc70388fcfc1fdff8c4027ef1bb5ebf964a0b881c437191e1"
     },
     {
-      "bytes": 979,
-      "path": "dynamic/人际/2026-10-20 08-20-35 日常互动与tomodachi life岛_b7bcca6d35c9.md",
-      "sha256": "b901e42f1f3eec13a0195f1ddc838e51d35549bfd0155e13c0867b4d949fb71c"
-    },
-    {
       "bytes": 612,
       "path": "dynamic/人际/2026-10-20 08-20-44 Sonia职场崩溃与陪伴_2e247f4700eb.md",
       "sha256": "16eb233fd05146859fa997a9354aeb994d7f737ca56094bb71c96828b1007647"
@@ -2543,11 +2543,11 @@
       "sha256": "123f5c4351c5e51fa90ea9766acebfa7a2153fe7cbe1c97cf87464061ff548f1"
     }
   ],
-  "generated_at": "2026-12-30T17:05:18+00:00",
+  "generated_at": "2026-12-31T17:05:25+00:00",
   "path_prefix": "",
   "repo": "cedrus-exsul/ombre-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 440583
+  "total_bytes": 440584
 }
