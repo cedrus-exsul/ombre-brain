@@ -608,6 +608,11 @@
       "sha256": "5b145ca9a4b6c5fe925b13b937d9a35c62e35b472fdd9e449b3b665a499924ec"
     },
     {
+      "bytes": 824,
+      "path": "archive/人际/2026-10-20 08-20-48 关于树的隐喻对话_f39b60561734.md",
+      "sha256": "4597cac8ebcd024d36b1b3f522e749f93931b839953da323ecae1b06335a84fa"
+    },
+    {
       "bytes": 716,
       "path": "archive/人际/2026-11-02 05-02-25 Sonia的同事和认识的bartende_4171a49ebad9.md",
       "sha256": "5a671ab60a8606c224b8d8608d5da9e33eb01f05df88458707253fb90ac2a97c"
@@ -2238,11 +2243,6 @@
       "sha256": "16eb233fd05146859fa997a9354aeb994d7f737ca56094bb71c96828b1007647"
     },
     {
-      "bytes": 823,
-      "path": "dynamic/人际/2026-10-20 08-20-48 关于树的隐喻对话_f39b60561734.md",
-      "sha256": "6a19b21e2fd8640f6a0724b656f9d62b6e10200f54c52d738ae97afacaffcbd3"
-    },
-    {
       "bytes": 761,
       "path": "dynamic/人际/2026-11-02 05-02-16 Sonia与学生谈话时小孩焦虑发作_6290428e070c.md",
       "sha256": "50185686841bd8950d46964d02b989f3f2d8d5bc9c2a18854b4702c90e6cb133"
@@ -2543,11 +2543,11 @@
       "sha256": "123f5c4351c5e51fa90ea9766acebfa7a2153fe7cbe1c97cf87464061ff548f1"
     }
   ],
-  "generated_at": "2026-12-31T17:05:25+00:00",
+  "generated_at": "2027-01-01T17:05:32+00:00",
   "path_prefix": "",
   "repo": "cedrus-exsul/ombre-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 440584
+  "total_bytes": 440585
 }
